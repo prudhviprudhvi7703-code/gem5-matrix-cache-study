@@ -1,0 +1,13 @@
+{
+  "source_repository": "https://github.com/gem5/gem5",
+  "source_revision": "e97d8fbfbe4ff549b2c90183956f719ada856756",
+  "source_describe": "v26.0.0.0-2-ge97d8fbfbe",
+  "simulator_target": "X86",
+  "simulator_binary_path_at_run_time": "build/X86/gem5.opt",
+  "simulator_binary_sha256": "59e623d535c251432224d526360e92eab7752869e25f60e154efbea7d0d6b4fe",
+  "build_command": "scons build/X86/gem5.opt -j1",
+  "configuration_script": "configs/deprecated/example/se.py",
+  "included_simulator_binary": "bin/gem5.opt",
+  "included_simulator_binary_sha256": "fae802d1f23d3e554892bfb475d1dfbddcbc61a6fc4dcc1568e6757a76522536",
+  "included_simulator_binary_note": "Stripped copy of the run-time binary; debug and unneeded symbols removed. The exact run-time binary checksum is simulator_binary_sha256."
+}

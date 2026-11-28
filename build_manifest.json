@@ -1,0 +1,18 @@
+{
+  "source": "src/matrix.c",
+  "source_sha256": "8f1db52c6bb13e965a1c2158bb95dd0515fefbced39ac4664557a9ff57538f87",
+  "binary": "bin/matrix",
+  "binary_sha256": "351e6ec0f9b7167d76fa35835ac966ac0e214f77f3f7667e0e84b976d6c6803f",
+  "compiler": "gcc",
+  "compiler_version": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "compiler_target": "x86_64-linux-gnu",
+  "compiler_flags": [
+    "-O2",
+    "-fno-tree-vectorize",
+    "-static",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "build_command": "gcc -O2 -fno-tree-vectorize -static -Wall -Wextra -Werror -o bin/matrix src/matrix.c"
+}

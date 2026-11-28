@@ -1,0 +1,14 @@
+Global frequency set at 1000000000000 ticks per second
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Nov  1 2026 10:57:30
+gem5 started Nov 28 2026 18:37:30
+gem5 executing on PRUDHVI, pid 415
+command line: /home/prudh/gem5/build/X86/gem5.opt --outdir=/mnt/c/Users/prudh/Documents/Codex/2026-11-28/what-would-make-this-publishable-rerun/outputs/gem5-matrix-cache-study/results/N64_T16_L21024KiB /home/prudh/gem5/configs/deprecated/example/se.py --cpu-type=X86O3CPU --caches --l2cache --l1i_size=32KiB --l1d_size=32KiB --l1i_assoc=2 --l1d_assoc=4 --l2_size=1024KiB --l2_assoc=8 --cacheline_size=64 --mem-type=DDR4_2400_4x16 --mem-channels=1 --mem-size=4GiB --sys-clock=1GHz --cpu-clock=2GHz --cmd=/mnt/c/Users/prudh/Documents/Codex/2026-11-28/what-would-make-this-publishable-rerun/outputs/gem5-matrix-cache-study/bin/matrix '--options=64 16'
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+matrix_n=64 tile=16 checksum=-1
+Exiting @ tick 697493500 because exiting with last active thread context

@@ -1,0 +1,30 @@
+{
+  "matrix_n": 256,
+  "tile_size": 32,
+  "l2_kib": 1024,
+  "gem5_revision": "e97d8fbfbe4ff549b2c90183956f719ada856756",
+  "gem5_binary_sha256": "59e623d535c251432224d526360e92eab7752869e25f60e154efbea7d0d6b4fe",
+  "workload_binary_sha256": "351e6ec0f9b7167d76fa35835ac966ac0e214f77f3f7667e0e84b976d6c6803f",
+  "command_argv": [
+    "/home/prudh/gem5/build/X86/gem5.opt",
+    "--outdir=/mnt/c/Users/prudh/Documents/Codex/2026-11-28/what-would-make-this-publishable-rerun/outputs/gem5-matrix-cache-study/results/N256_T32_L21024KiB",
+    "/home/prudh/gem5/configs/deprecated/example/se.py",
+    "--cpu-type=X86O3CPU",
+    "--caches",
+    "--l2cache",
+    "--l1i_size=32KiB",
+    "--l1d_size=32KiB",
+    "--l1i_assoc=2",
+    "--l1d_assoc=4",
+    "--l2_size=1024KiB",
+    "--l2_assoc=8",
+    "--cacheline_size=64",
+    "--mem-type=DDR4_2400_4x16",
+    "--mem-channels=1",
+    "--mem-size=4GiB",
+    "--sys-clock=1GHz",
+    "--cpu-clock=2GHz",
+    "--cmd=/mnt/c/Users/prudh/Documents/Codex/2026-11-28/what-would-make-this-publishable-rerun/outputs/gem5-matrix-cache-study/bin/matrix",
+    "--options=256 32"
+  ]
+}
